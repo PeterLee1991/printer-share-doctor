@@ -1,0 +1,15 @@
+build/
+
+# Local third-party reverse-engineering inputs and derived dumps
+analysis/samples/
+analysis/il/
+analysis/legacy_bat_utf8.txt
+
+# Keep historical local release packages out of the public repository
+dist/PrinterShareDoctor-1.0.*.zip
+
+*.user
+*.suo
+.vs/
+Thumbs.db
+.DS_Store
